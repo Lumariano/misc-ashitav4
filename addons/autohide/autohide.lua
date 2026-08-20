@@ -314,7 +314,7 @@ ashita.events.register("d3d_present", "d3d_present_cb", function ()
 
                 imgui.BeginGroup();
 
-                if (imgui.BeginChild("menu_list", { imgui.GetWindowWidth() / 2, 200 }, true, ImGuiWindowFlags_HorizontalScrollbar)) then
+                if (imgui.BeginChild("menu_list", { imgui.GetWindowWidth() / 2, 200 }, ImGuiChildFlags_Borders, ImGuiWindowFlags_HorizontalScrollbar)) then
                     for k, v in ipairs(autohide.settings.menus) do
                         imgui.PushID(k);
 
